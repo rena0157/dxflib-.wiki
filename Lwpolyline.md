@@ -1,1 +1,3 @@
-TODO: Add lwpolylines
+## LWPOLYLINES
+
+Lwpolylines or polylines "poly" for many and lines well .. for lines. They are an AutoCAD entity that is made of many lines. There are many benifits of drawing with polylines over drawing with lines. Firstly is the fact that polylines can also have arced segments within them. Secondly, they can be closed and therefore provide a defined area. Another useful property is that they are the basis for hatches, another extremely useful AutoCAD Entity. 
